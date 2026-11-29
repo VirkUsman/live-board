@@ -1,7 +1,5 @@
 # live-board
 
-_Built with AI assistance._
-
 A shared task board that several people can have open at once. A Node server
 speaks WebSocket (`ws`), keeps the board in Redis, and a React client built
 with Vite shows three columns, who else is on the board, and moves cards with
